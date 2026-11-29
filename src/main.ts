@@ -47,3 +47,9 @@ async function main(): Promise<void> {
 }
 
 void main();
+
+// The service worker makes the app installable and lets it start offline (public/sw.js).
+// Only in the production build: in the dev server it would cache Vite's modules.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  addEventListener('load', () => void navigator.serviceWorker.register('sw.js'));
+}

@@ -135,7 +135,7 @@ Analysen av pulsen, som pulsdrift och HRR30/HRR60, görs i elitledet. stakometer
 - Breakthroughs inom passet: när W′-balansen går under noll, föreslå ny signatur (steg 7)
 - Kalibrering av W′-återhämtningen för stakning
 - Separat pulsband och kraftkurva per drag (§5)
-- PWA och offline-läge
+- PWA och offline-läge: grunden är klar (manifest, ikon och en service worker som hämtar från nätet först och faller tillbaka på cachen)
 - FIT-export, bara om passen ska till Garmin eller Strava
 
 **Flyttat till elitledet:**
