@@ -52,7 +52,7 @@ Arbetet efter v1 står i [`plan.md`](plan.md) (beslut 2026-09-29). Där står oc
 - Breakthroughs inom ett pass
 - Separat pulsband, med RR-intervallen som rådata
 - Kraftkurva per drag
-- PWA och offline-läge
+- Offline-läge utöver det enkla skalet (appen är installerbar och startar offline, se `public/sw.js`)
 - FIT-export, bara om passen ska till Garmin eller Strava
 
 **Hör till elitledet – bygg inte här:** signaturens nedgång över veckor, Low/High/Peak Load, HRR30/HRR60-analys, Form Check och träningsrekommendationer, import från Concept2 Logbook, passgenerator och maskininlärning, ATL/CTL per energisystem.
@@ -104,6 +104,7 @@ src/
   ui/          views/ (start, workouts, workout, live, session, history, settings)
                live/canvas.ts, gauge.ts, maxChart.ts
                strip.ts, components.ts, icons.ts
+public/        manifest.webmanifest, sw.js, icons/ (appikonen; icon.svg är källan)
 tests/
   fixtures/    rå hex från riktig PM5 (steg 0)
 ```
